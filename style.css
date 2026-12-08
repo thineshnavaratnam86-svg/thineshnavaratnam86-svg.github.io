@@ -712,6 +712,24 @@ ul {
   color: var(--text-secondary);
 }
 
+.timeline-details {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+.timeline-block {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+.timeline-block strong {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
 /* =========================================================
    Publications & Community
    ========================================================= */
